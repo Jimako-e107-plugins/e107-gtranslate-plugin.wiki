@@ -2,7 +2,9 @@
 
 ## **CDN / Local Tab**
 
-![image](https://github.com/user-attachments/assets/b562409a-e98c-475e-b01f-97a89d99deb6)
+![image](https://github.com/user-attachments/assets/eb3631b9-1751-43ce-9aea-43d8407f4725)
+
+Url structure is not offered in free services version.
 
 Flags are always loaded from the local folder. 
 
