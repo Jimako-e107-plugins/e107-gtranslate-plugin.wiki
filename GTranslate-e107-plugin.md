@@ -1,4 +1,24 @@
+# About plugin
+
+This plugin is just my playing with e107 preferences and testing their limits.
+
+It translates e107 with GTranslate plugin, that uses Google Translate automatic translation service to translate e107 site with Google power and make it multilingual.  You can find more information: https://gtranslate.io/
+
+e107 plugin uses a free version only that you can find on the [Website Translator Widget](https://gtranslate.io/website-translator-widget) page.
+
 # Preferences
+
+## **General**
+
+Displayed options depend on selected type of widget.
+
+![image](https://github.com/user-attachments/assets/9b52730a-6d56-407a-b673-ecfbc986c81f)
+
+![image](https://github.com/user-attachments/assets/03bdf2c1-6ae4-4991-96d8-82af94f682a5)
+
+etc.
+
+It is possible that I missed to hide some options, just report this (compare with official widget)
 
 ## **CDN / Local Tab**
 
@@ -31,5 +51,12 @@ OFF:
 ![image](https://github.com/user-attachments/assets/a3b6cd86-1205-484c-8975-aa9c3fc7ff32)
 
 
- 
+# How to use it
+
+- shortcode {GTRANSLATE} in your theme (f.e. theme.html). 
+
+- shortcode menu for inserting this shortcode in Menu manager (not core solution)
+
+- create new Menu and insert content there. Select menu template (core solution). Result depends on your theme.
+
 
