@@ -1,10 +1,10 @@
-### **CDN / Local Tab**
+## **CDN / Local Tab**
 
 ![image](https://github.com/user-attachments/assets/b562409a-e98c-475e-b01f-97a89d99deb6)
 
 Flags are always loaded from the local folder. 
 
-### **Languages Tab**
+## **Languages Tab**
 
 **Translate from** is disabled, it is set by Frontend language of your site (value of CORE_LC from languages files)
 
